@@ -1,0 +1,1001 @@
+employee_id,age,gender,department,job_role,education_level,salary,experience_years,performance_rating,emp_status,attrition
+1,59,Female,Finance,Analyst,Master,50963.0,10,2,Permanent,No
+2,49,Male,Sales,Manager,,68954.0,15,3,Contract,No
+3,35,Male,HR,Executive,High School,97309.0,16,5,Permanent,No
+4,28,Female,HR,Developer,Master,25717.0,18,5,Contract,No
+5,41,Male,Finance,Manager,High School,36676.0,17,2,Permanent,No
+6,59,Male,Operations,Developer,Bachelor,29434.0,2,1,Contract,No
+7,39,Female,IT,Manager,Master,74810.0,15,3,Permanent,No
+8,43,Male,Finance,Developer,High School,119636.0,5,4,Permanent,Yes
+9,31,Male,Finance,Developer,High School,29994.0,11,2,Contract,No
+10,31,Female,Sales,Analyst,Bachelor,29234.0,10,3,Contract,No
+11,44,Female,HR,Developer,Master,94300.0,14,3,Permanent,No
+12,56,Male,Finance,Analyst,Bachelor,68949.0,14,4,Contract,Yes
+13,44,Male,Finance,Executive,High School,62405.0,15,3,Contract,Yes
+14,23,Female,Operations,Executive,High School,59872.0,9,1,Permanent,No
+15,42,Female,Operations,Analyst,Master,67215.0,11,1,Contract,No
+16,22,Male,IT,Analyst,High School,48185.0,12,1,Permanent,Yes
+17,44,Female,Sales,Manager,Master,68442.0,3,3,Permanent,No
+18,50,Male,IT,Manager,Bachelor,,6,1,Contract,No
+19,58,Male,Operations,Manager,Master,66153.0,1,4,Contract,Yes
+20,22,Male,HR,Executive,Master,102535.0,14,3,Permanent,No
+21,41,Male,Operations,Manager,High School,27581.0,7,5,Permanent,No
+22,53,Male,Sales,Developer,High School,76717.0,6,3,Permanent,No
+23,32,Female,Operations,Developer,,27763.0,14,4,Permanent,No
+24,42,Female,Sales,Manager,High School,,13,5,Permanent,No
+25,45,Female,Sales,Developer,High School,80480.0,7,3,Permanent,No
+26,47,Female,Sales,Executive,High School,63759.0,11,1,Contract,No
+27,48,Male,Sales,Developer,Master,101067.0,12,2,Contract,No
+28,36,Male,Sales,Executive,High School,50307.0,10,2,Contract,Yes
+29,35,Male,HR,Analyst,Master,36064.0,16,1,Permanent,No
+30,23,Male,IT,Analyst,High School,101848.0,16,2,Contract,No
+31,57,Female,Finance,Analyst,Bachelor,62548.0,3,2,Permanent,Yes
+32,27,Male,IT,Analyst,High School,61945.0,7,1,Permanent,No
+33,41,Male,Sales,Developer,High School,72937.0,4,1,Contract,Yes
+34,29,Female,HR,Manager,Master,,15,3,Permanent,No
+35,59,Female,Operations,Developer,Master,,3,3,Permanent,No
+36,38,Female,HR,Executive,High School,115101.0,14,1,Permanent,No
+37,24,Female,Sales,Developer,Bachelor,27382.0,11,4,Permanent,No
+38,45,Male,HR,Developer,High School,74683.0,4,2,Permanent,Yes
+39,34,Male,HR,Executive,High School,112999.0,15,3,Permanent,No
+40,29,Female,Sales,Analyst,Bachelor,70276.0,13,2,Contract,Yes
+41,46,Male,HR,Analyst,Master,58402.0,9,5,Permanent,No
+42,22,Male,Finance,Analyst,High School,116881.0,6,1,Permanent,Yes
+43,40,Male,Finance,Manager,,51946.0,12,4,Permanent,No
+44,48,Female,HR,Executive,Master,104698.0,19,5,Permanent,No
+45,27,Male,Operations,Executive,Bachelor,98933.0,4,5,Contract,No
+46,28,Female,Sales,Developer,Bachelor,47335.0,2,5,Contract,No
+47,55,Male,Finance,Manager,Master,70095.0,14,1,Permanent,No
+48,34,Male,Operations,Analyst,High School,104930.0,3,3,Permanent,Yes
+49,37,Male,HR,Manager,Master,52197.0,14,1,Permanent,Yes
+50,56,Female,Operations,Executive,High School,47010.0,13,3,Contract,No
+51,24,Male,IT,Executive,High School,49123.0,19,5,Contract,Yes
+52,22,Female,Finance,Developer,Bachelor,112923.0,18,5,Contract,Yes
+53,26,Female,HR,Developer,High School,27890.0,12,4,Contract,No
+54,24,Female,Sales,Executive,High School,118305.0,9,3,Permanent,No
+55,49,Male,HR,Analyst,Master,33026.0,4,5,Contract,No
+56,38,Male,Sales,Analyst,Bachelor,89925.0,19,2,Contract,No
+57,46,Male,HR,Manager,High School,93842.0,19,4,Permanent,No
+58,54,Male,Operations,Executive,High School,58665.0,5,1,Permanent,No
+59,30,Female,Operations,Executive,Bachelor,34277.0,3,4,Contract,No
+60,56,Female,Operations,Analyst,Master,67239.0,1,2,Contract,No
+61,34,Female,IT,Analyst,Bachelor,72664.0,15,3,Contract,No
+62,51,Male,Sales,Executive,Bachelor,73008.0,17,1,Contract,No
+63,35,Female,Operations,Developer,High School,39683.0,4,1,Permanent,No
+64,28,Male,IT,Executive,High School,25670.0,3,3,Permanent,Yes
+65,34,Female,Sales,Executive,Master,114211.0,12,4,Contract,Yes
+66,43,Male,HR,Analyst,High School,42889.0,18,5,Contract,Yes
+67,41,Male,IT,Analyst,High School,80612.0,1,4,Contract,No
+68,36,Female,Finance,Developer,Bachelor,69535.0,12,2,Contract,No
+69,38,Female,IT,Developer,High School,103542.0,10,5,Contract,No
+70,44,Female,IT,Manager,Master,79319.0,3,4,Permanent,No
+71,46,Female,Sales,Executive,Bachelor,117067.0,19,3,Permanent,No
+72,45,Male,HR,Analyst,Master,46639.0,19,2,Permanent,Yes
+73,49,Female,Finance,Developer,Bachelor,89712.0,14,2,Contract,No
+74,35,Female,Operations,Manager,High School,41633.0,3,2,Contract,No
+75,21,Female,Operations,Manager,Bachelor,59660.0,8,5,Permanent,No
+76,45,Male,IT,Analyst,Bachelor,93975.0,6,1,Permanent,No
+77,27,Male,Sales,Analyst,High School,57172.0,18,5,Contract,Yes
+78,29,Female,Sales,Manager,,84197.0,18,4,Permanent,Yes
+79,44,Male,Operations,Developer,Master,83847.0,5,1,Contract,Yes
+80,21,Female,Finance,Manager,Master,36577.0,5,4,Contract,No
+81,28,Male,HR,Executive,High School,102299.0,19,1,Permanent,No
+82,44,Male,Finance,Executive,High School,45176.0,14,5,Permanent,No
+83,31,Male,HR,Analyst,High School,69386.0,14,2,Permanent,No
+84,37,Male,Operations,Developer,Bachelor,88972.0,19,3,Contract,No
+85,28,Female,HR,Developer,Bachelor,114791.0,8,2,Contract,No
+86,55,Female,Sales,Executive,Bachelor,66003.0,3,5,Permanent,Yes
+87,55,Female,IT,Manager,High School,44996.0,17,1,Contract,No
+88,53,Male,IT,Analyst,Master,111598.0,17,2,Contract,No
+89,25,Female,Operations,Manager,High School,60931.0,4,5,Contract,Yes
+90,59,Female,Sales,Manager,Bachelor,60710.0,19,4,Permanent,No
+91,48,Female,Finance,Manager,Bachelor,59693.0,10,3,Contract,No
+92,27,Male,Sales,Developer,High School,60740.0,4,2,Permanent,No
+93,29,Male,IT,Executive,High School,102241.0,3,1,Permanent,No
+94,28,Male,IT,Developer,Bachelor,118583.0,11,4,Contract,No
+95,32,Female,Sales,Executive,Bachelor,101502.0,1,5,Permanent,No
+96,54,Female,Sales,Analyst,Bachelor,42374.0,12,3,Contract,Yes
+97,53,Female,IT,Analyst,High School,101674.0,9,1,Permanent,Yes
+98,43,Male,Finance,Manager,Bachelor,106471.0,8,5,Permanent,Yes
+99,44,Male,Operations,Executive,Bachelor,70913.0,9,5,Contract,Yes
+100,57,Female,Operations,Executive,Master,91025.0,6,2,Permanent,No
+101,55,Male,Sales,Executive,High School,69516.0,3,2,Permanent,No
+102,42,Male,Operations,Manager,Master,,18,1,Permanent,Yes
+103,47,Male,IT,Manager,Master,51069.0,9,5,Contract,No
+104,55,Male,IT,Analyst,,81233.0,2,2,Contract,Yes
+105,21,Female,Sales,Developer,High School,109811.0,18,3,Permanent,No
+106,55,Male,Sales,Executive,Bachelor,84049.0,1,3,Permanent,Yes
+107,57,Male,Sales,Executive,High School,64178.0,19,5,Permanent,No
+108,34,Male,Finance,Developer,Master,57821.0,9,2,Contract,No
+109,23,Male,Operations,Executive,High School,76727.0,1,1,Contract,No
+110,21,Female,Sales,Manager,Bachelor,85935.0,1,1,Permanent,No
+111,25,Female,HR,Manager,Bachelor,41999.0,16,1,Contract,No
+112,46,Male,HR,Executive,Bachelor,87522.0,15,3,Contract,Yes
+113,34,Male,IT,Manager,High School,63712.0,15,2,Contract,Yes
+114,59,Male,Operations,Manager,Master,89551.0,13,2,Contract,Yes
+115,47,Male,Sales,Executive,Master,65172.0,6,3,Permanent,No
+116,29,Male,HR,Analyst,High School,58722.0,10,1,Contract,Yes
+117,35,Male,Operations,Developer,Bachelor,35625.0,0,1,Contract,No
+118,35,Female,IT,Manager,,92165.0,10,5,Permanent,No
+119,46,Male,Finance,Analyst,Bachelor,101509.0,3,4,Permanent,No
+120,33,Female,Operations,Manager,High School,31859.0,6,2,Contract,No
+121,52,Female,Operations,Manager,Bachelor,66609.0,14,2,Contract,Yes
+122,59,Male,Finance,Developer,Master,68307.0,17,2,Permanent,Yes
+123,52,Female,Operations,Manager,Master,46839.0,11,4,Permanent,No
+124,24,Female,IT,Developer,Bachelor,52216.0,16,5,Permanent,No
+125,50,Female,IT,Developer,High School,77953.0,0,4,Contract,Yes
+126,57,Female,Finance,Developer,Bachelor,109481.0,10,1,Contract,Yes
+127,43,Female,Sales,Analyst,High School,85593.0,0,1,Permanent,No
+128,59,Female,HR,Executive,Bachelor,97075.0,14,2,Contract,Yes
+129,35,Male,Sales,Analyst,Master,74522.0,9,3,Permanent,No
+130,49,Female,Operations,Executive,High School,29886.0,6,2,Contract,No
+131,56,Female,HR,Executive,High School,32485.0,1,3,Permanent,No
+132,33,Female,Finance,Developer,High School,56455.0,9,4,Permanent,Yes
+133,52,Male,Finance,Manager,Master,41767.0,3,1,Contract,Yes
+134,27,Female,HR,Developer,Bachelor,53453.0,11,3,Contract,No
+135,42,Male,IT,Manager,Master,101280.0,18,4,Contract,No
+136,48,Female,HR,Executive,High School,78442.0,10,1,Contract,No
+137,22,Male,Operations,Developer,Bachelor,76877.0,7,3,Contract,No
+138,26,Male,IT,Manager,Master,37226.0,17,2,Contract,No
+139,48,Female,Finance,Analyst,High School,118405.0,10,2,Permanent,Yes
+140,48,Female,HR,Manager,High School,47588.0,10,2,Contract,Yes
+141,40,Male,Sales,Developer,Master,103976.0,12,4,Permanent,No
+142,50,Female,Sales,Analyst,Master,56709.0,2,2,Permanent,Yes
+143,31,Male,Operations,Manager,Master,,11,5,Contract,Yes
+144,48,Male,Sales,Manager,High School,113031.0,2,1,Permanent,No
+145,45,Male,HR,Manager,Master,62019.0,9,4,Permanent,No
+146,59,Male,HR,Manager,High School,69948.0,16,2,Contract,No
+147,53,Male,Sales,Manager,Master,90133.0,1,1,Contract,No
+148,21,Female,HR,Analyst,High School,91458.0,16,3,Contract,Yes
+149,47,Male,Operations,Executive,High School,52526.0,15,2,Permanent,No
+150,33,Male,IT,Analyst,Bachelor,98493.0,1,1,Contract,No
+151,23,Female,Operations,Analyst,Master,77198.0,19,5,Contract,No
+152,59,Male,Operations,Analyst,Master,68395.0,5,3,Contract,No
+153,26,Female,HR,Executive,High School,49031.0,9,5,Contract,Yes
+154,28,Female,IT,Developer,High School,100542.0,9,1,Permanent,No
+155,47,Female,HR,Executive,High School,62701.0,7,5,Contract,Yes
+156,29,Male,Finance,Analyst,Bachelor,50939.0,0,1,Permanent,No
+157,57,Male,HR,Manager,Bachelor,74145.0,12,1,Contract,No
+158,53,Male,HR,Manager,High School,45324.0,8,5,Permanent,No
+159,44,Female,HR,Analyst,Master,47867.0,9,1,Permanent,No
+160,35,Male,IT,Manager,Master,25203.0,14,2,Permanent,Yes
+161,52,Female,HR,Analyst,Bachelor,41544.0,4,1,Contract,No
+162,52,Male,IT,Manager,Bachelor,,15,4,Permanent,No
+163,44,Female,Sales,Executive,High School,54063.0,12,1,Contract,Yes
+164,32,Male,Finance,Developer,Master,115880.0,19,4,Contract,No
+165,59,Male,IT,Developer,High School,28748.0,17,1,Contract,No
+166,22,Male,Sales,Executive,Bachelor,91629.0,10,1,Contract,Yes
+167,23,Female,IT,Executive,Master,105764.0,8,5,Contract,No
+168,57,Female,IT,Analyst,Master,45884.0,15,2,Permanent,Yes
+169,37,Male,Finance,Analyst,Bachelor,50183.0,1,2,Contract,No
+170,22,Male,Operations,Analyst,High School,106570.0,1,3,Permanent,Yes
+171,22,Female,Operations,Manager,High School,96246.0,11,5,Permanent,No
+172,48,Female,IT,Analyst,Master,44259.0,7,5,Permanent,No
+173,43,Female,HR,Executive,Bachelor,60959.0,8,2,Permanent,No
+174,57,Male,Sales,Developer,Master,58457.0,11,5,Permanent,No
+175,52,Female,HR,Manager,Bachelor,110679.0,8,2,Permanent,No
+176,53,Male,HR,Analyst,High School,27103.0,9,5,Permanent,No
+177,21,Female,IT,Manager,,90901.0,1,1,Contract,Yes
+178,39,Male,IT,Manager,High School,69535.0,15,2,Permanent,No
+179,22,Female,IT,Analyst,Bachelor,41103.0,19,2,Contract,No
+180,46,Female,IT,Manager,Master,115012.0,6,4,Permanent,No
+181,52,Female,Operations,Developer,High School,103278.0,1,5,Permanent,No
+182,26,Female,IT,Executive,Master,37391.0,0,5,Permanent,No
+183,52,Female,Operations,Executive,Master,53901.0,18,2,Permanent,No
+184,24,Male,Operations,Developer,High School,106159.0,3,1,Contract,No
+185,31,Female,IT,Manager,High School,92914.0,1,1,Contract,Yes
+186,37,Female,Finance,Analyst,Master,75357.0,13,1,Contract,No
+187,58,Female,Sales,Manager,Master,111908.0,1,5,Permanent,No
+188,44,Male,HR,Developer,Master,63437.0,14,4,Permanent,No
+189,25,Female,Operations,Manager,Master,60503.0,11,2,Permanent,No
+190,54,Male,Sales,Executive,High School,118459.0,4,3,Contract,Yes
+191,26,Female,Finance,Manager,High School,100403.0,19,4,Permanent,No
+192,42,Female,HR,Developer,Master,66258.0,6,3,Contract,No
+193,31,Male,HR,Executive,,,9,4,Contract,Yes
+194,36,Female,Operations,Manager,Bachelor,89286.0,13,1,Permanent,No
+195,53,Male,IT,Manager,High School,99842.0,13,5,Permanent,Yes
+196,29,Male,Finance,Executive,Master,39908.0,4,3,Contract,No
+197,26,Female,Operations,Analyst,Master,117617.0,17,4,Contract,Yes
+198,36,Male,Finance,Executive,High School,75626.0,13,5,Contract,No
+199,49,Female,IT,Analyst,Bachelor,62228.0,1,3,Permanent,No
+200,23,Female,IT,Developer,Bachelor,48386.0,11,2,Permanent,No
+201,40,Male,Operations,Developer,Bachelor,,5,4,Permanent,No
+202,56,Male,IT,Executive,High School,,3,2,Permanent,No
+203,39,Male,Sales,Executive,Bachelor,85815.0,12,1,Permanent,Yes
+204,46,Male,HR,Developer,High School,109748.0,3,2,Permanent,Yes
+205,23,Female,Operations,Analyst,High School,88344.0,13,2,Contract,No
+206,39,Female,Finance,Developer,Master,,15,4,Contract,Yes
+207,40,Male,Sales,Executive,Bachelor,101234.0,3,1,Contract,No
+208,52,Female,Operations,Developer,High School,86114.0,0,2,Permanent,No
+209,27,Female,IT,Executive,Bachelor,95130.0,12,5,Contract,No
+210,53,Female,IT,Executive,Bachelor,50525.0,3,3,Permanent,No
+211,59,Female,IT,Developer,Master,104818.0,19,2,Permanent,Yes
+212,38,Male,IT,Analyst,Bachelor,39334.0,17,1,Contract,No
+213,21,Male,Finance,Manager,Master,119715.0,5,2,Permanent,No
+214,31,Female,Sales,Developer,High School,87767.0,2,3,Contract,No
+215,48,Male,HR,Manager,Bachelor,31644.0,12,1,Contract,No
+216,45,Male,Finance,Developer,High School,57933.0,15,4,Permanent,Yes
+217,43,Male,Finance,Manager,Bachelor,68469.0,4,1,Contract,No
+218,51,Female,HR,Analyst,High School,58687.0,3,4,Contract,No
+219,50,Female,HR,Analyst,Bachelor,77656.0,7,1,Contract,No
+220,55,Female,IT,Developer,Bachelor,,18,3,Contract,No
+221,27,Male,Finance,Executive,Bachelor,90206.0,13,3,Permanent,No
+222,36,Female,Operations,Manager,Bachelor,61607.0,6,1,Contract,No
+223,46,Female,HR,Executive,Bachelor,108178.0,13,2,Contract,Yes
+224,22,Male,HR,Executive,Bachelor,48993.0,5,3,Contract,No
+225,21,Female,Sales,Executive,Bachelor,69386.0,11,4,Permanent,No
+226,32,Female,Operations,Analyst,Bachelor,71287.0,15,4,Contract,No
+227,25,Male,Operations,Developer,Bachelor,111724.0,16,5,Permanent,No
+228,57,Male,HR,Developer,High School,118308.0,12,4,Contract,Yes
+229,52,Male,IT,Analyst,Master,101312.0,13,5,Contract,No
+230,29,Female,Sales,Analyst,Bachelor,100324.0,6,1,Contract,No
+231,55,Female,Operations,Developer,Master,96196.0,13,1,Permanent,No
+232,39,Female,HR,Executive,Bachelor,95014.0,14,1,Permanent,No
+233,36,Male,Operations,Manager,Bachelor,33210.0,11,2,Permanent,No
+234,23,Male,Sales,Manager,High School,35922.0,16,2,Permanent,Yes
+235,40,Female,Sales,Manager,High School,61289.0,8,5,Permanent,No
+236,44,Female,Finance,Executive,Master,58340.0,14,4,Permanent,No
+237,53,Male,HR,Developer,High School,64850.0,11,4,Contract,No
+238,44,Male,Sales,Analyst,High School,81984.0,1,1,Permanent,No
+239,31,Male,Finance,Developer,Master,109178.0,4,3,Contract,No
+240,28,Male,Finance,Executive,High School,36094.0,12,2,Permanent,No
+241,56,Female,Operations,Analyst,Bachelor,112959.0,19,2,Permanent,Yes
+242,58,Male,Operations,Executive,Master,58418.0,7,1,Permanent,No
+243,40,Female,Finance,Manager,Master,30741.0,13,2,Contract,No
+244,55,Female,Operations,Manager,Bachelor,97374.0,14,1,Permanent,No
+245,45,Female,Sales,Executive,High School,93798.0,10,5,Permanent,No
+246,55,Male,IT,Analyst,Master,,0,4,Contract,No
+247,45,Male,Sales,Analyst,Master,47164.0,2,3,Contract,No
+248,49,Male,Finance,Developer,Bachelor,60595.0,16,4,Contract,No
+249,38,Male,Finance,Manager,Bachelor,,18,4,Contract,No
+250,38,Female,Sales,Developer,High School,39211.0,13,5,Permanent,No
+251,22,Male,Operations,Developer,Master,30232.0,7,2,Contract,No
+252,55,Male,Operations,Executive,High School,92753.0,12,3,Permanent,No
+253,36,Female,Finance,Executive,High School,77691.0,19,2,Permanent,No
+254,56,Male,HR,Developer,Bachelor,114765.0,2,4,Contract,No
+255,53,Female,Operations,Manager,Master,104768.0,4,1,Permanent,No
+256,24,Female,Sales,Executive,Master,50613.0,8,4,Contract,No
+257,53,Female,Operations,Developer,,39026.0,5,2,Permanent,No
+258,34,Female,Sales,Developer,Bachelor,78535.0,1,4,Contract,No
+259,41,Female,Finance,Developer,Bachelor,119090.0,12,1,Contract,No
+260,40,Female,Operations,Developer,Bachelor,55908.0,4,5,Contract,No
+261,28,Female,Sales,Developer,Bachelor,77113.0,7,2,Contract,No
+262,27,Female,Finance,Developer,Bachelor,44610.0,0,4,Contract,No
+263,23,Male,HR,Executive,Master,71646.0,19,2,Contract,Yes
+264,37,Male,Sales,Manager,High School,88185.0,11,5,Permanent,No
+265,53,Male,HR,Developer,Master,97567.0,10,4,Permanent,No
+266,32,Male,HR,Analyst,High School,72574.0,6,4,Permanent,No
+267,42,Female,IT,Executive,Bachelor,116051.0,14,2,Contract,No
+268,42,Male,Operations,Executive,High School,61182.0,10,2,Permanent,Yes
+269,50,Female,Sales,Developer,Master,25570.0,15,1,Contract,Yes
+270,58,Male,HR,Executive,Master,44288.0,2,5,Permanent,No
+271,58,Male,IT,Developer,High School,103824.0,19,1,Permanent,No
+272,28,Male,Finance,Manager,Bachelor,54877.0,13,4,Contract,No
+273,47,Female,Sales,Manager,Bachelor,109425.0,2,2,Permanent,Yes
+274,47,Male,HR,Executive,Master,25917.0,0,4,Permanent,Yes
+275,54,Female,Operations,Executive,,100602.0,14,4,Permanent,No
+276,41,Female,IT,Analyst,Bachelor,89575.0,0,3,Contract,No
+277,50,Male,HR,Executive,Bachelor,97518.0,16,3,Permanent,No
+278,53,Male,Operations,Analyst,Master,64104.0,1,4,Contract,Yes
+279,48,Male,HR,Manager,Bachelor,43062.0,19,2,Permanent,No
+280,53,Female,Sales,Manager,High School,41999.0,5,4,Permanent,Yes
+281,25,Male,Sales,Developer,Master,86845.0,7,3,Permanent,Yes
+282,39,Female,Sales,Manager,Master,34941.0,15,2,Permanent,No
+283,24,Female,IT,Analyst,,86169.0,18,4,Contract,No
+284,55,Male,Sales,Executive,Master,48470.0,0,5,Permanent,Yes
+285,37,Male,Operations,Developer,Bachelor,84821.0,2,5,Contract,No
+286,48,Female,HR,Analyst,Bachelor,111669.0,2,4,Contract,No
+287,50,Female,Finance,Executive,High School,69435.0,4,2,Permanent,No
+288,49,Female,Operations,Developer,Bachelor,29529.0,11,4,Permanent,No
+289,26,Male,Operations,Manager,High School,108055.0,11,4,Contract,Yes
+290,55,Female,Sales,Analyst,High School,37192.0,19,3,Contract,No
+291,57,Male,IT,Executive,Bachelor,99102.0,12,5,Permanent,No
+292,44,Female,HR,Developer,High School,97762.0,19,3,Permanent,No
+293,49,Female,IT,Developer,Bachelor,111795.0,8,3,Permanent,No
+294,51,Male,HR,Manager,Master,59087.0,6,4,Permanent,Yes
+295,55,Female,HR,Executive,Master,91677.0,3,3,Permanent,No
+296,53,Male,IT,Manager,High School,29627.0,18,5,Contract,Yes
+297,41,Male,Operations,Manager,Bachelor,81541.0,18,3,Permanent,No
+298,52,Female,HR,Executive,Bachelor,93226.0,5,5,Permanent,No
+299,43,Male,IT,Executive,Master,28255.0,12,3,Contract,No
+300,53,Male,HR,Executive,Master,82433.0,10,5,Permanent,No
+301,23,Female,Finance,Analyst,Bachelor,30213.0,12,3,Permanent,No
+302,38,Male,Operations,Executive,High School,,12,3,Contract,No
+303,45,Male,Sales,Developer,Master,50380.0,19,2,Permanent,No
+304,51,Male,HR,Manager,High School,,14,5,Contract,Yes
+305,23,Female,Finance,Analyst,High School,44173.0,12,5,Permanent,No
+306,44,Male,Sales,Executive,Master,78027.0,10,5,Permanent,Yes
+307,52,Female,Sales,Analyst,High School,48989.0,18,1,Permanent,No
+308,42,Female,HR,Executive,High School,49519.0,7,3,Contract,No
+309,43,Male,IT,Analyst,Bachelor,47439.0,19,5,Contract,No
+310,22,Male,HR,Manager,High School,101949.0,7,1,Contract,No
+311,47,Male,Finance,Manager,Bachelor,39995.0,9,2,Contract,Yes
+312,22,Female,Sales,Developer,Master,48559.0,15,5,Permanent,No
+313,46,Male,HR,Developer,Master,114049.0,18,5,Contract,No
+314,37,Male,IT,Executive,Bachelor,30021.0,10,1,Contract,No
+315,53,Male,HR,Manager,Master,46119.0,12,3,Contract,No
+316,29,Male,Operations,Analyst,High School,76539.0,8,2,Permanent,No
+317,59,Male,IT,Analyst,High School,119835.0,19,5,Permanent,No
+318,49,Female,Finance,Analyst,High School,64350.0,18,3,Contract,Yes
+319,46,Female,Sales,Developer,Master,71223.0,15,2,Contract,Yes
+320,55,Male,HR,Analyst,High School,50517.0,6,4,Permanent,No
+321,45,Male,IT,Developer,Master,103653.0,18,4,Contract,No
+322,44,Male,Operations,Developer,High School,47250.0,11,2,Contract,No
+323,33,Male,IT,Executive,Bachelor,109486.0,14,1,Contract,No
+324,27,Female,Operations,Analyst,Master,107895.0,13,2,Contract,No
+325,56,Male,Finance,Analyst,Master,114132.0,10,2,Permanent,No
+326,40,Female,Sales,Manager,High School,116066.0,9,1,Permanent,Yes
+327,21,Female,Finance,Executive,Master,91798.0,10,1,Permanent,Yes
+328,28,Male,HR,Manager,Master,79199.0,5,3,Contract,No
+329,36,Female,IT,Executive,Bachelor,84546.0,1,3,Contract,No
+330,34,Female,Operations,Analyst,Bachelor,113151.0,10,1,Permanent,No
+331,32,Female,Operations,Developer,High School,28327.0,18,4,Permanent,No
+332,43,Female,IT,Developer,Bachelor,54768.0,5,4,Permanent,No
+333,35,Male,IT,Developer,High School,89418.0,13,2,Contract,No
+334,48,Male,HR,Developer,High School,119386.0,19,5,Permanent,Yes
+335,54,Female,Finance,Developer,High School,67788.0,5,2,Contract,No
+336,22,Male,Operations,Manager,Master,107384.0,16,2,Contract,No
+337,52,Male,HR,Executive,Bachelor,71830.0,9,5,Permanent,No
+338,43,Male,Finance,Analyst,High School,77446.0,0,1,Permanent,No
+339,42,Male,HR,Manager,Bachelor,40160.0,2,4,Contract,No
+340,45,Male,Operations,Executive,High School,81583.0,7,2,Permanent,No
+341,42,Female,IT,Developer,Bachelor,58998.0,7,5,Permanent,No
+342,42,Male,IT,Executive,Bachelor,52230.0,19,3,Contract,No
+343,26,Male,Finance,Executive,High School,34076.0,14,2,Contract,No
+344,35,Male,Sales,Developer,Master,,6,4,Contract,No
+345,57,Male,Finance,Developer,Bachelor,56085.0,10,1,Contract,No
+346,53,Female,Sales,Developer,Master,80571.0,6,2,Contract,Yes
+347,28,Female,HR,Analyst,Master,,3,2,Permanent,No
+348,25,Female,HR,Developer,High School,30750.0,11,5,Contract,Yes
+349,59,Female,Operations,Analyst,High School,103768.0,5,3,Contract,No
+350,24,Male,Sales,Developer,High School,60903.0,13,3,Contract,No
+351,26,Female,Operations,Analyst,Bachelor,97489.0,11,1,Permanent,No
+352,52,Male,IT,Executive,High School,57093.0,10,4,Contract,No
+353,50,Male,Sales,Manager,High School,116036.0,18,1,Contract,No
+354,55,Male,Finance,Executive,Bachelor,112954.0,4,2,Contract,Yes
+355,36,Male,IT,Executive,Bachelor,59314.0,13,2,Permanent,No
+356,33,Male,IT,Developer,High School,73225.0,15,3,Contract,No
+357,50,Female,Finance,Analyst,High School,112985.0,12,4,Contract,No
+358,39,Female,IT,Manager,High School,108014.0,19,5,Contract,Yes
+359,37,Female,Sales,Developer,High School,60179.0,3,4,Permanent,No
+360,39,Female,Operations,Developer,Master,50338.0,10,2,Permanent,No
+361,48,Male,IT,Developer,Master,117435.0,16,5,Permanent,No
+362,46,Female,Sales,Executive,High School,94681.0,6,4,Permanent,No
+363,57,Male,HR,Analyst,Master,57101.0,13,4,Contract,No
+364,46,Female,Sales,Analyst,Bachelor,27775.0,10,5,Contract,No
+365,43,Male,Operations,Manager,Master,70619.0,8,2,Permanent,No
+366,29,Male,Sales,Analyst,Master,70838.0,12,4,Permanent,Yes
+367,32,Female,Finance,Analyst,High School,44539.0,17,5,Contract,No
+368,21,Male,Operations,Developer,Master,,10,2,Contract,No
+369,21,Male,HR,Developer,Master,90149.0,14,5,Permanent,Yes
+370,54,Female,Finance,Executive,Master,51616.0,18,5,Permanent,No
+371,52,Male,Sales,Developer,Master,104655.0,0,4,Permanent,No
+372,45,Female,Operations,Developer,Bachelor,115695.0,3,2,Permanent,No
+373,21,Female,HR,Developer,High School,79567.0,13,4,Contract,No
+374,36,Female,Finance,Developer,High School,62099.0,13,1,Permanent,No
+375,59,Male,HR,Executive,Bachelor,100831.0,2,1,Permanent,No
+376,25,Male,Sales,Developer,Master,86799.0,16,2,Contract,No
+377,42,Male,HR,Manager,Bachelor,115221.0,2,5,Contract,No
+378,49,Female,IT,Manager,Master,50479.0,15,4,Contract,No
+379,23,Male,Finance,Manager,Bachelor,71172.0,13,4,Contract,No
+380,32,Female,HR,Manager,High School,80863.0,19,2,Contract,No
+381,46,Female,Sales,Developer,High School,67043.0,12,2,Permanent,Yes
+382,36,Male,Sales,Manager,High School,107569.0,14,1,Permanent,Yes
+383,57,Female,HR,Developer,Master,40408.0,13,3,Permanent,No
+384,42,Male,Sales,Executive,Master,82980.0,18,2,Contract,No
+385,49,Male,Operations,Manager,Bachelor,107956.0,5,3,Permanent,Yes
+386,34,Male,Operations,Analyst,Bachelor,,9,2,Contract,No
+387,48,Male,Operations,Manager,,29131.0,14,5,Permanent,Yes
+388,25,Male,IT,Manager,Master,69825.0,19,5,Permanent,No
+389,50,Female,HR,Developer,Bachelor,36349.0,5,1,Contract,No
+390,25,Female,IT,Manager,Master,85931.0,9,1,Contract,No
+391,32,Female,Sales,Analyst,Master,69254.0,6,3,Permanent,No
+392,36,Male,IT,Developer,High School,63225.0,16,2,Permanent,Yes
+393,46,Male,Sales,Developer,High School,37453.0,17,4,Permanent,No
+394,46,Male,Sales,Executive,Master,43814.0,16,1,Permanent,No
+395,41,Female,Finance,Executive,Master,43263.0,8,4,Permanent,No
+396,59,Male,Operations,Manager,Master,102694.0,9,4,Contract,No
+397,56,Female,Sales,Executive,Master,40735.0,9,2,Contract,No
+398,53,Female,Finance,Executive,High School,40830.0,6,3,Contract,No
+399,50,Male,Operations,Executive,Bachelor,72893.0,15,2,Contract,Yes
+400,57,Male,Sales,Developer,High School,69673.0,17,1,Permanent,No
+401,43,Female,Sales,Developer,Bachelor,114462.0,5,4,Permanent,No
+402,30,Male,IT,Developer,Master,70066.0,19,2,Contract,Yes
+403,25,Female,IT,Executive,Bachelor,28373.0,0,2,Permanent,No
+404,56,Male,Operations,Developer,,35335.0,0,2,Contract,No
+405,54,Male,Sales,Executive,High School,48741.0,11,1,Permanent,No
+406,51,Female,HR,Developer,Master,35692.0,1,3,Permanent,No
+407,30,Male,IT,Developer,High School,,3,2,Permanent,No
+408,39,Female,Operations,Analyst,Master,70541.0,16,1,Contract,No
+409,52,Male,Sales,Manager,High School,59057.0,3,4,Contract,Yes
+410,21,Female,Sales,Executive,High School,91983.0,10,5,Contract,No
+411,25,Female,HR,Analyst,Master,44583.0,3,1,Contract,Yes
+412,24,Male,Operations,Developer,Bachelor,47765.0,0,5,Permanent,No
+413,36,Female,Sales,Executive,High School,84287.0,6,2,Permanent,No
+414,44,Male,IT,Developer,Bachelor,48906.0,17,2,Permanent,No
+415,36,Male,HR,Manager,,110103.0,8,1,Permanent,No
+416,22,Male,Operations,Analyst,High School,,2,5,Contract,No
+417,48,Female,HR,Manager,High School,71525.0,7,2,Permanent,No
+418,52,Female,IT,Analyst,High School,63230.0,18,4,Permanent,No
+419,47,Male,Operations,Developer,Bachelor,44520.0,3,3,Permanent,No
+420,40,Male,HR,Manager,Bachelor,110238.0,17,3,Contract,No
+421,44,Female,Finance,Manager,High School,76934.0,19,2,Contract,Yes
+422,32,Male,IT,Developer,High School,50566.0,10,5,Contract,No
+423,55,Male,IT,Manager,Bachelor,98193.0,13,2,Permanent,Yes
+424,53,Female,IT,Executive,Master,55134.0,17,5,Contract,No
+425,53,Male,Finance,Analyst,Master,35345.0,15,4,Permanent,No
+426,57,Female,Finance,Analyst,Bachelor,,2,5,Permanent,No
+427,32,Male,Sales,Analyst,High School,117949.0,14,2,Permanent,Yes
+428,23,Female,HR,Executive,High School,95744.0,3,4,Contract,Yes
+429,21,Male,Sales,Analyst,Master,58455.0,4,1,Contract,No
+430,53,Male,HR,Developer,Master,,16,3,Permanent,No
+431,30,Female,Finance,Manager,Bachelor,79219.0,6,2,Permanent,No
+432,49,Male,Finance,Executive,Master,70991.0,15,2,Contract,No
+433,33,Female,Sales,Analyst,Bachelor,98616.0,13,2,Contract,No
+434,32,Male,Operations,Developer,Master,112438.0,15,4,Contract,No
+435,51,Female,Sales,Manager,Master,34486.0,6,1,Permanent,No
+436,22,Female,HR,Manager,Master,63862.0,8,5,Permanent,No
+437,55,Female,Sales,Executive,High School,83870.0,3,1,Permanent,Yes
+438,43,Female,IT,Executive,High School,111694.0,10,4,Contract,No
+439,37,Male,HR,Executive,High School,68856.0,1,2,Contract,Yes
+440,46,Male,HR,Developer,Master,111055.0,11,3,Contract,No
+441,28,Female,Operations,Developer,Bachelor,56379.0,11,2,Permanent,Yes
+442,49,Female,Finance,Executive,Bachelor,89729.0,3,5,Permanent,Yes
+443,46,Female,HR,Analyst,Bachelor,,17,3,Contract,No
+444,30,Male,Finance,Manager,Bachelor,79353.0,6,2,Permanent,Yes
+445,46,Male,Sales,Manager,High School,74996.0,0,3,Contract,Yes
+446,54,Male,IT,Developer,High School,39031.0,12,1,Permanent,No
+447,27,Male,Operations,Manager,Master,105072.0,5,4,Contract,Yes
+448,24,Female,Finance,Analyst,Master,90982.0,5,2,Permanent,Yes
+449,31,Female,HR,Manager,Bachelor,61683.0,11,5,Permanent,No
+450,49,Female,Finance,Developer,High School,42618.0,7,1,Contract,No
+451,56,Male,HR,Developer,Bachelor,31587.0,18,2,Contract,No
+452,45,Male,Finance,Analyst,Master,87790.0,4,1,Contract,No
+453,41,Male,HR,Analyst,Master,56480.0,17,5,Contract,No
+454,56,Female,Sales,Manager,Bachelor,45527.0,4,2,Contract,Yes
+455,30,Female,HR,Manager,Master,48569.0,9,5,Permanent,No
+456,57,Male,HR,Developer,Bachelor,36151.0,0,3,Contract,No
+457,29,Female,IT,Analyst,High School,96094.0,9,5,Contract,No
+458,44,Male,HR,Analyst,Bachelor,84174.0,4,3,Contract,No
+459,55,Male,IT,Analyst,High School,69739.0,11,2,Permanent,Yes
+460,55,Female,Operations,Manager,High School,57954.0,6,3,Contract,No
+461,56,Male,IT,Analyst,Master,60303.0,8,2,Contract,No
+462,38,Female,Sales,Developer,Master,59700.0,11,2,Contract,No
+463,59,Male,IT,Developer,Master,118036.0,0,4,Permanent,Yes
+464,52,Female,Operations,Manager,Bachelor,92568.0,10,2,Permanent,Yes
+465,44,Female,Sales,Executive,Bachelor,91788.0,14,3,Contract,Yes
+466,43,Female,Finance,Manager,Master,96045.0,1,4,Permanent,No
+467,52,Male,Finance,Executive,Bachelor,62842.0,19,4,Contract,Yes
+468,57,Male,IT,Analyst,Master,38900.0,6,2,Permanent,Yes
+469,32,Female,IT,Manager,Bachelor,105059.0,11,5,Contract,No
+470,33,Female,Operations,Developer,High School,26881.0,17,5,Permanent,Yes
+471,43,Male,Operations,Analyst,High School,58037.0,2,4,Contract,No
+472,45,Male,HR,Developer,Master,26630.0,6,2,Contract,No
+473,55,Male,Operations,Analyst,Bachelor,45789.0,10,5,Permanent,No
+474,50,Female,HR,Manager,Bachelor,113059.0,17,2,Contract,No
+475,37,Male,Sales,Executive,High School,108494.0,11,2,Contract,No
+476,40,Male,IT,Analyst,High School,71151.0,5,4,Contract,No
+477,45,Female,Sales,Executive,,73920.0,4,4,Contract,Yes
+478,42,Male,Operations,Analyst,High School,92231.0,0,1,Permanent,Yes
+479,33,Male,Sales,Developer,Master,105357.0,11,5,Contract,No
+480,39,Male,Sales,Developer,High School,28262.0,10,5,Permanent,No
+481,56,Female,Sales,Analyst,High School,91981.0,3,5,Permanent,No
+482,32,Female,Operations,Executive,Bachelor,106972.0,17,3,Permanent,No
+483,39,Female,Sales,Manager,High School,100485.0,3,2,Permanent,No
+484,32,Female,HR,Manager,High School,79722.0,16,4,Contract,Yes
+485,29,Female,Operations,Developer,,114499.0,1,5,Contract,No
+486,27,Female,Sales,Manager,High School,75818.0,1,1,Permanent,No
+487,48,Female,Operations,Developer,Master,54932.0,11,5,Contract,No
+488,34,Male,Finance,Manager,High School,31901.0,5,2,Permanent,No
+489,51,Male,HR,Analyst,High School,33597.0,9,2,Contract,Yes
+490,39,Female,Sales,Developer,Master,88909.0,15,4,Contract,No
+491,36,Male,Finance,Developer,Bachelor,97391.0,13,3,Contract,No
+492,25,Male,Finance,Analyst,Master,109214.0,6,4,Permanent,Yes
+493,55,Female,Operations,Developer,Master,33263.0,18,5,Permanent,No
+494,32,Male,Finance,Manager,Master,88293.0,16,1,Contract,No
+495,45,Male,HR,Manager,Bachelor,,8,4,Permanent,No
+496,41,Male,HR,Developer,High School,116679.0,12,3,Permanent,No
+497,56,Male,IT,Manager,Master,36874.0,4,4,Contract,Yes
+498,43,Male,HR,Executive,Master,118065.0,4,2,Permanent,No
+499,36,Female,Finance,Developer,Bachelor,111402.0,9,5,Contract,No
+500,59,Female,HR,Analyst,Master,39079.0,9,5,Contract,No
+501,59,Female,Operations,Executive,High School,74850.0,6,5,Contract,Yes
+502,34,Male,IT,Developer,Bachelor,,14,5,Permanent,No
+503,51,Female,Finance,Analyst,High School,34018.0,6,5,Contract,No
+504,25,Male,IT,Manager,High School,74500.0,14,5,Contract,Yes
+505,55,Male,Finance,Analyst,Bachelor,37100.0,2,1,Permanent,No
+506,43,Male,Operations,Executive,Master,82021.0,18,3,Permanent,Yes
+507,49,Male,IT,Manager,High School,44800.0,9,5,Permanent,No
+508,31,Female,Sales,Developer,High School,88400.0,14,3,Permanent,Yes
+509,38,Female,Finance,Manager,,117446.0,2,5,Contract,No
+510,32,Male,Sales,Developer,High School,54437.0,5,4,Permanent,No
+511,29,Female,IT,Developer,Bachelor,101537.0,11,5,Permanent,No
+512,30,Male,Sales,Analyst,Bachelor,71675.0,14,2,Permanent,No
+513,37,Female,Sales,Analyst,High School,44942.0,5,1,Permanent,No
+514,58,Female,IT,Analyst,Master,45862.0,12,4,Contract,No
+515,27,Male,Operations,Executive,High School,36669.0,18,4,Permanent,Yes
+516,33,Female,Sales,Executive,Master,78772.0,2,2,Contract,Yes
+517,29,Male,Sales,Analyst,High School,,7,5,Permanent,No
+518,47,Female,Operations,Executive,Master,35878.0,7,1,Contract,Yes
+519,22,Male,Sales,Manager,High School,27985.0,19,4,Contract,No
+520,25,Male,Sales,Manager,Master,98648.0,14,1,Permanent,No
+521,49,Female,Sales,Executive,High School,,3,4,Contract,No
+522,57,Female,HR,Executive,High School,43931.0,18,5,Permanent,No
+523,58,Male,Operations,Manager,Master,117876.0,2,4,Contract,No
+524,39,Female,Sales,Developer,Bachelor,25336.0,12,4,Contract,No
+525,28,Female,Operations,Manager,Master,67933.0,7,3,Contract,No
+526,21,Male,Finance,Manager,Bachelor,109899.0,15,5,Permanent,No
+527,42,Male,Finance,Executive,High School,70536.0,12,2,Contract,Yes
+528,37,Female,Sales,Manager,Master,94504.0,2,2,Permanent,No
+529,27,Male,Operations,Executive,Master,76148.0,15,5,Contract,No
+530,45,Male,Operations,Executive,Master,41279.0,8,2,Contract,No
+531,24,Male,Operations,Analyst,Bachelor,93665.0,13,5,Contract,Yes
+532,56,Female,HR,Manager,Bachelor,96386.0,12,2,Contract,Yes
+533,26,Female,Finance,Developer,High School,111124.0,6,3,Contract,No
+534,51,Male,Operations,Analyst,Bachelor,102485.0,14,2,Contract,No
+535,39,Female,Operations,Executive,Bachelor,99055.0,6,4,Permanent,No
+536,59,Male,HR,Executive,High School,116911.0,5,5,Permanent,No
+537,47,Female,HR,Developer,Master,102273.0,1,1,Permanent,No
+538,30,Male,Operations,Executive,Master,91670.0,8,1,Contract,No
+539,46,Male,IT,Manager,High School,101474.0,16,5,Permanent,No
+540,39,Female,Operations,Analyst,Master,,4,3,Contract,Yes
+541,59,Male,Operations,Executive,Bachelor,115022.0,11,2,Permanent,No
+542,23,Female,HR,Executive,High School,116632.0,0,3,Permanent,No
+543,33,Female,HR,Developer,High School,96128.0,9,1,Contract,No
+544,48,Male,Operations,Manager,High School,43108.0,10,5,Contract,No
+545,40,Male,Operations,Executive,Master,77495.0,15,5,Permanent,No
+546,48,Female,Operations,Developer,High School,107806.0,13,3,Permanent,No
+547,28,Male,HR,Executive,High School,118185.0,7,3,Permanent,No
+548,59,Male,Operations,Developer,High School,101533.0,16,2,Permanent,No
+549,21,Male,Operations,Developer,Master,81830.0,17,4,Contract,Yes
+550,23,Male,Sales,Manager,Bachelor,99640.0,11,4,Permanent,Yes
+551,33,Male,IT,Executive,High School,,16,2,Contract,No
+552,48,Female,Finance,Manager,Bachelor,91406.0,13,4,Contract,No
+553,45,Female,IT,Developer,Master,119220.0,15,1,Permanent,No
+554,53,Male,Sales,Analyst,Master,64519.0,13,4,Contract,No
+555,58,Male,Finance,Executive,Master,74649.0,8,2,Permanent,No
+556,26,Male,Operations,Analyst,Master,59524.0,3,4,Contract,Yes
+557,52,Female,Sales,Executive,Bachelor,58885.0,10,5,Contract,Yes
+558,41,Male,Operations,Manager,,69369.0,5,3,Permanent,Yes
+559,36,Female,HR,Manager,Master,55676.0,14,1,Contract,No
+560,41,Female,Sales,Manager,Master,89093.0,4,5,Contract,Yes
+561,31,Female,HR,Manager,Bachelor,72764.0,10,5,Permanent,No
+562,57,Male,Sales,Manager,Bachelor,75799.0,17,2,Contract,No
+563,56,Female,Sales,Analyst,Master,104414.0,12,3,Contract,No
+564,55,Male,HR,Manager,High School,118095.0,10,3,Permanent,Yes
+565,39,Female,Finance,Developer,High School,97307.0,13,1,Permanent,No
+566,40,Male,IT,Developer,Master,107062.0,17,2,Contract,No
+567,38,Female,Operations,Analyst,Bachelor,56923.0,18,1,Contract,No
+568,34,Male,Sales,Executive,Master,103388.0,14,4,Contract,No
+569,35,Female,Operations,Developer,Master,72574.0,8,5,Permanent,Yes
+570,51,Male,HR,Executive,Bachelor,,7,1,Contract,No
+571,21,Male,Operations,Analyst,Master,78664.0,19,5,Contract,No
+572,23,Male,HR,Executive,Master,92384.0,0,2,Contract,No
+573,36,Male,Operations,Executive,Master,56027.0,3,4,Contract,No
+574,43,Female,IT,Executive,Bachelor,60464.0,13,2,Contract,No
+575,31,Female,IT,Executive,High School,59485.0,1,4,Contract,Yes
+576,32,Male,IT,Analyst,High School,44456.0,15,4,Permanent,No
+577,30,Female,IT,Developer,Bachelor,99795.0,2,5,Permanent,No
+578,52,Male,IT,Manager,High School,60554.0,7,2,Contract,No
+579,36,Male,IT,Executive,Master,71922.0,5,2,Contract,No
+580,28,Female,HR,Developer,High School,38409.0,15,1,Permanent,No
+581,58,Male,Sales,Developer,Master,94327.0,15,2,Permanent,No
+582,32,Male,Operations,Analyst,High School,116400.0,6,1,Permanent,Yes
+583,44,Female,IT,Developer,Bachelor,,12,3,Contract,No
+584,48,Male,HR,Analyst,High School,88627.0,12,3,Contract,No
+585,28,Male,HR,Executive,High School,108424.0,4,3,Contract,No
+586,48,Male,HR,Executive,High School,44692.0,19,2,Contract,No
+587,56,Male,Sales,Manager,Bachelor,114037.0,17,2,Permanent,No
+588,46,Female,Operations,Manager,High School,103840.0,14,1,Permanent,No
+589,28,Female,Sales,Manager,Bachelor,79200.0,17,4,Permanent,No
+590,48,Female,Finance,Developer,Master,118063.0,1,1,Permanent,No
+591,48,Male,HR,Executive,High School,82415.0,9,3,Contract,No
+592,57,Male,Finance,Analyst,Bachelor,43074.0,12,1,Contract,No
+593,56,Female,IT,Manager,Bachelor,40549.0,17,4,Permanent,No
+594,47,Male,IT,Analyst,High School,54963.0,14,2,Permanent,Yes
+595,37,Male,Sales,Analyst,Master,116456.0,11,1,Permanent,No
+596,29,Male,Operations,Manager,Bachelor,77265.0,14,3,Permanent,No
+597,53,Male,Finance,Executive,High School,41061.0,12,3,Permanent,Yes
+598,40,Female,Operations,Manager,Master,83226.0,17,2,Contract,Yes
+599,33,Female,Sales,Analyst,,53810.0,14,1,Contract,No
+600,48,Female,IT,Manager,Bachelor,85006.0,10,4,Permanent,No
+601,49,Male,Operations,Analyst,Master,47800.0,18,2,Permanent,No
+602,33,Female,Operations,Analyst,Master,100476.0,2,1,Permanent,Yes
+603,55,Female,IT,Manager,High School,94460.0,6,5,Contract,No
+604,26,Male,Finance,Developer,High School,82767.0,13,3,Contract,No
+605,38,Male,IT,Manager,Bachelor,53054.0,13,4,Contract,No
+606,25,Female,Operations,Developer,Master,100319.0,12,4,Permanent,No
+607,45,Female,Finance,Analyst,Master,70397.0,11,4,Contract,No
+608,22,Female,Finance,Analyst,Master,38233.0,8,3,Permanent,No
+609,30,Female,IT,Developer,Bachelor,115020.0,0,1,Contract,No
+610,50,Male,Operations,Analyst,Master,50068.0,18,2,Contract,No
+611,25,Female,Sales,Developer,Master,90727.0,10,1,Contract,No
+612,53,Female,Operations,Developer,Bachelor,115610.0,18,2,Permanent,Yes
+613,21,Male,HR,Analyst,High School,95453.0,17,4,Permanent,Yes
+614,38,Female,Sales,Executive,High School,50832.0,11,1,Contract,No
+615,52,Male,Finance,Developer,Bachelor,111242.0,0,4,Permanent,No
+616,31,Male,Sales,Manager,Master,38682.0,18,5,Permanent,Yes
+617,41,Male,Finance,Manager,Bachelor,117298.0,19,4,Permanent,Yes
+618,46,Female,Finance,Analyst,High School,48383.0,16,4,Permanent,Yes
+619,45,Female,Sales,Executive,High School,83160.0,4,2,Permanent,No
+620,42,Male,Finance,Analyst,,118332.0,2,5,Permanent,No
+621,47,Female,Finance,Executive,Bachelor,48666.0,1,4,Permanent,No
+622,33,Female,HR,Developer,High School,83817.0,2,4,Contract,No
+623,53,Male,Operations,Developer,Bachelor,116198.0,7,5,Permanent,No
+624,54,Male,Operations,Developer,,59642.0,15,5,Permanent,No
+625,55,Female,HR,Developer,Bachelor,66830.0,5,1,Contract,Yes
+626,21,Male,Sales,Manager,Bachelor,35234.0,12,2,Contract,No
+627,41,Female,IT,Manager,Bachelor,82616.0,15,5,Contract,No
+628,26,Female,IT,Analyst,High School,34221.0,15,5,Contract,No
+629,48,Female,IT,Executive,Bachelor,36410.0,2,3,Permanent,Yes
+630,37,Female,HR,Developer,High School,105055.0,12,5,Contract,No
+631,25,Male,HR,Developer,High School,86413.0,13,2,Contract,No
+632,51,Male,Finance,Executive,Bachelor,26051.0,7,4,Permanent,No
+633,25,Male,IT,Executive,Bachelor,100301.0,11,4,Permanent,Yes
+634,58,Male,Sales,Analyst,High School,101918.0,7,4,Permanent,No
+635,23,Female,Sales,Executive,High School,103116.0,8,4,Contract,Yes
+636,43,Female,IT,Developer,Master,81563.0,0,3,Permanent,No
+637,57,Male,IT,Developer,High School,69757.0,5,5,Contract,No
+638,57,Female,IT,Developer,Master,,18,4,Permanent,No
+639,30,Female,HR,Developer,Master,76257.0,10,1,Permanent,No
+640,30,Female,HR,Developer,Master,25307.0,10,4,Contract,No
+641,39,Male,HR,Analyst,Bachelor,81889.0,12,5,Permanent,No
+642,37,Male,Operations,Developer,Bachelor,93895.0,10,4,Permanent,No
+643,41,Male,Sales,Analyst,High School,60944.0,17,3,Permanent,No
+644,34,Female,Sales,Developer,Master,63134.0,14,2,Permanent,No
+645,29,Male,Finance,Manager,Bachelor,52323.0,0,2,Permanent,No
+646,21,Male,HR,Manager,Bachelor,96762.0,6,5,Contract,No
+647,33,Male,Operations,Manager,Bachelor,112225.0,12,2,Contract,No
+648,24,Male,Operations,Manager,Bachelor,50954.0,11,2,Permanent,No
+649,21,Male,Sales,Analyst,Bachelor,80021.0,17,1,Contract,No
+650,52,Male,HR,Analyst,Master,114959.0,18,5,Contract,No
+651,54,Female,Finance,Executive,Master,104866.0,14,5,Contract,No
+652,48,Female,HR,Developer,Master,95427.0,7,2,Permanent,No
+653,51,Male,IT,Manager,Master,29992.0,18,2,Permanent,No
+654,28,Male,HR,Analyst,,26961.0,9,2,Permanent,Yes
+655,59,Female,IT,Developer,Master,37497.0,6,3,Contract,Yes
+656,46,Female,IT,Developer,Bachelor,57551.0,17,4,Contract,No
+657,54,Male,Finance,Analyst,Master,101384.0,15,3,Permanent,No
+658,23,Male,Sales,Manager,High School,80755.0,19,5,Permanent,No
+659,32,Male,HR,Executive,Bachelor,38255.0,5,1,Contract,No
+660,21,Male,IT,Developer,Master,29567.0,8,4,Contract,Yes
+661,25,Female,HR,Executive,Master,73847.0,12,1,Permanent,No
+662,50,Male,Sales,Manager,Master,73003.0,7,5,Contract,Yes
+663,50,Male,Sales,Manager,Bachelor,45389.0,15,5,Contract,No
+664,37,Male,Operations,Executive,Bachelor,69523.0,12,1,Contract,No
+665,43,Male,Sales,Manager,High School,86576.0,12,1,Contract,Yes
+666,35,Female,Finance,Developer,Bachelor,68919.0,16,1,Contract,No
+667,57,Female,IT,Executive,Bachelor,107103.0,19,5,Contract,No
+668,41,Female,Operations,Manager,Master,28358.0,4,2,Contract,No
+669,34,Male,Finance,Executive,Bachelor,113535.0,16,1,Permanent,Yes
+670,22,Male,HR,Developer,Master,101524.0,8,4,Permanent,No
+671,31,Female,IT,Manager,Master,30698.0,1,5,Contract,Yes
+672,59,Male,Sales,Developer,Bachelor,91809.0,17,3,Contract,No
+673,58,Male,IT,Manager,High School,118079.0,8,3,Contract,No
+674,54,Female,HR,Analyst,High School,80805.0,5,4,Permanent,No
+675,58,Female,Operations,Manager,Bachelor,56349.0,10,2,Permanent,Yes
+676,54,Female,Operations,Executive,High School,101777.0,5,1,Contract,No
+677,38,Female,Operations,Manager,Master,75248.0,5,5,Permanent,No
+678,50,Male,Sales,Developer,Master,100033.0,12,1,Contract,Yes
+679,35,Male,Finance,Developer,Bachelor,69041.0,10,5,Contract,No
+680,47,Female,Finance,Manager,High School,56954.0,13,3,Contract,No
+681,54,Male,IT,Executive,High School,33002.0,1,1,Contract,Yes
+682,58,Female,Sales,Analyst,Master,94783.0,7,4,Contract,Yes
+683,53,Female,Operations,Executive,Bachelor,112234.0,2,2,Contract,No
+684,44,Male,Operations,Analyst,High School,44738.0,2,4,Contract,Yes
+685,35,Female,HR,Developer,Bachelor,35703.0,0,2,Permanent,Yes
+686,50,Male,HR,Executive,High School,,18,1,Contract,No
+687,37,Male,Operations,Analyst,Master,108106.0,17,1,Permanent,No
+688,25,Male,Operations,Manager,Master,86899.0,16,2,Contract,No
+689,49,Male,Sales,Developer,Bachelor,37392.0,19,3,Contract,No
+690,24,Female,Finance,Manager,Master,69724.0,12,5,Permanent,No
+691,30,Male,HR,Developer,High School,57299.0,2,4,Permanent,Yes
+692,37,Female,Finance,Executive,Master,40641.0,0,4,Contract,No
+693,30,Female,Sales,Executive,Bachelor,,3,4,Permanent,No
+694,37,Female,Operations,Developer,Bachelor,31305.0,12,1,Contract,No
+695,40,Female,Finance,Developer,Bachelor,43782.0,16,4,Contract,No
+696,44,Male,Operations,Developer,High School,103257.0,10,5,Permanent,No
+697,25,Male,Operations,Executive,High School,102963.0,1,5,Permanent,Yes
+698,54,Female,IT,Analyst,High School,45566.0,15,2,Permanent,Yes
+699,26,Female,Finance,Manager,High School,92766.0,1,1,Permanent,No
+700,22,Male,Finance,Manager,High School,31511.0,18,5,Contract,No
+701,33,Female,Operations,Executive,Master,51177.0,18,3,Permanent,No
+702,31,Male,Sales,Manager,High School,29765.0,15,1,Permanent,No
+703,43,Female,IT,Developer,High School,45354.0,18,1,Permanent,No
+704,36,Male,Operations,Analyst,Master,48929.0,8,5,Permanent,No
+705,51,Female,HR,Manager,High School,53820.0,0,3,Permanent,Yes
+706,31,Female,HR,Analyst,Bachelor,54523.0,9,2,Contract,Yes
+707,36,Male,IT,Developer,High School,,18,5,Contract,No
+708,28,Female,Sales,Manager,High School,91163.0,0,3,Permanent,No
+709,24,Female,Operations,Executive,Bachelor,102525.0,1,1,Permanent,No
+710,24,Male,Finance,Analyst,Bachelor,38780.0,15,3,Contract,No
+711,45,Female,IT,Developer,Bachelor,31589.0,11,1,Permanent,Yes
+712,23,Male,Sales,Analyst,Bachelor,59812.0,7,5,Contract,No
+713,52,Male,Finance,Manager,High School,118664.0,17,5,Contract,No
+714,23,Female,HR,Manager,Bachelor,70939.0,1,4,Permanent,Yes
+715,47,Female,HR,Executive,Bachelor,76493.0,12,4,Contract,No
+716,49,Female,Finance,Developer,Master,118326.0,5,4,Permanent,No
+717,52,Female,IT,Developer,Bachelor,65953.0,5,5,Permanent,Yes
+718,39,Female,HR,Executive,Bachelor,90785.0,8,2,Contract,No
+719,41,Female,Operations,Executive,Master,44309.0,15,5,Contract,No
+720,25,Female,Finance,Developer,Master,79195.0,10,3,Permanent,No
+721,38,Male,Finance,Analyst,High School,50901.0,6,5,Contract,No
+722,48,Female,HR,Analyst,Master,48576.0,9,5,Permanent,No
+723,42,Male,IT,Executive,High School,56508.0,9,1,Contract,Yes
+724,41,Female,Operations,Analyst,Master,99711.0,19,1,Contract,No
+725,26,Female,IT,Developer,Master,50464.0,17,1,Permanent,No
+726,21,Male,Sales,Manager,High School,85281.0,19,5,Permanent,No
+727,25,Female,Sales,Manager,Master,41260.0,8,2,Permanent,No
+728,32,Female,HR,Analyst,High School,60440.0,14,3,Contract,No
+729,46,Male,HR,Executive,Master,81683.0,3,3,Permanent,No
+730,54,Female,HR,Executive,Bachelor,66430.0,7,2,Permanent,No
+731,34,Female,Sales,Executive,Master,26987.0,8,2,Contract,No
+732,46,Female,IT,Executive,High School,50105.0,12,3,Contract,No
+733,47,Male,IT,Executive,Master,103484.0,8,4,Permanent,No
+734,29,Female,HR,Analyst,High School,38026.0,3,1,Permanent,No
+735,46,Female,Operations,Manager,High School,93309.0,16,1,Permanent,No
+736,42,Female,IT,Manager,Bachelor,70927.0,15,3,Permanent,No
+737,50,Female,Sales,Analyst,Bachelor,100414.0,14,2,Contract,No
+738,37,Male,Finance,Executive,High School,82535.0,2,4,Contract,No
+739,46,Male,Finance,Analyst,Master,67946.0,19,3,Permanent,No
+740,56,Female,Finance,Manager,High School,81561.0,4,1,Permanent,No
+741,21,Female,Operations,Developer,High School,35377.0,4,5,Permanent,No
+742,28,Male,HR,Analyst,Master,78592.0,19,2,Contract,Yes
+743,55,Male,Sales,Executive,Master,32347.0,14,5,Permanent,No
+744,35,Female,Operations,Manager,Master,58776.0,17,3,Permanent,Yes
+745,42,Male,Sales,Manager,Master,28783.0,14,1,Contract,Yes
+746,34,Female,Sales,Manager,High School,80798.0,1,4,Contract,Yes
+747,46,Male,HR,Manager,High School,29298.0,12,5,Permanent,No
+748,48,Male,Finance,Executive,Bachelor,95204.0,3,4,Permanent,No
+749,43,Male,HR,Developer,High School,111207.0,9,1,Contract,No
+750,34,Male,Operations,Manager,Master,80161.0,12,5,Permanent,No
+751,44,Female,Operations,Analyst,Bachelor,85652.0,9,4,Permanent,No
+752,22,Male,Operations,Developer,Master,59484.0,8,4,Contract,No
+753,46,Male,HR,Manager,High School,45922.0,7,5,Contract,No
+754,34,Female,Sales,Developer,Bachelor,59028.0,2,1,Contract,No
+755,27,Male,Sales,Analyst,Master,45316.0,15,4,Permanent,Yes
+756,23,Male,IT,Manager,Bachelor,101996.0,13,3,Contract,Yes
+757,43,Female,Operations,Analyst,Bachelor,41968.0,8,5,Contract,No
+758,38,Male,Sales,Executive,High School,55266.0,10,2,Permanent,No
+759,58,Female,IT,Manager,Master,49000.0,2,2,Permanent,Yes
+760,55,Female,Sales,Manager,Bachelor,39011.0,4,1,Contract,Yes
+761,35,Female,Operations,Manager,,27866.0,9,3,Contract,No
+762,45,Female,Finance,Manager,Master,30898.0,12,4,Permanent,No
+763,57,Male,Operations,Executive,Bachelor,43395.0,3,2,Permanent,No
+764,48,Female,HR,Manager,Bachelor,64019.0,12,1,Contract,No
+765,30,Male,Sales,Developer,Bachelor,29006.0,11,3,Contract,No
+766,59,Male,Sales,Manager,Master,59393.0,4,3,Permanent,No
+767,37,Male,HR,Executive,Master,35956.0,9,1,Contract,No
+768,59,Male,HR,Manager,,75042.0,8,1,Permanent,Yes
+769,42,Male,Finance,Developer,Master,31078.0,19,4,Contract,No
+770,46,Male,Sales,Executive,High School,54631.0,6,1,Permanent,Yes
+771,45,Male,Sales,Executive,Bachelor,87901.0,1,4,Permanent,Yes
+772,37,Male,Finance,Developer,Master,94497.0,6,4,Contract,No
+773,33,Male,IT,Developer,Bachelor,119813.0,7,5,Contract,No
+774,40,Male,Finance,Developer,Bachelor,66574.0,6,3,Permanent,No
+775,45,Female,Operations,Developer,High School,56417.0,13,3,Contract,Yes
+776,24,Female,Sales,Developer,Master,113020.0,18,3,Contract,No
+777,30,Female,HR,Executive,Master,108639.0,4,5,Contract,No
+778,23,Male,Operations,Executive,Bachelor,90006.0,17,4,Permanent,No
+779,38,Female,Sales,Manager,,119881.0,19,4,Contract,Yes
+780,56,Female,Finance,Manager,Bachelor,64454.0,11,1,Contract,No
+781,42,Female,Operations,Analyst,Bachelor,26587.0,16,5,Permanent,No
+782,54,Male,Sales,Manager,High School,79710.0,12,1,Contract,Yes
+783,28,Male,IT,Manager,High School,111567.0,1,5,Contract,No
+784,39,Male,IT,Developer,High School,116748.0,12,1,Permanent,No
+785,57,Male,HR,Developer,Bachelor,100886.0,6,2,Permanent,Yes
+786,26,Female,Sales,Manager,Master,43816.0,9,3,Contract,Yes
+787,46,Female,IT,Analyst,High School,110824.0,5,3,Contract,Yes
+788,54,Female,Finance,Developer,Master,54432.0,2,4,Permanent,No
+789,26,Female,Sales,Manager,High School,73617.0,2,2,Permanent,Yes
+790,57,Male,Finance,Manager,High School,97373.0,17,3,Contract,No
+791,53,Male,Finance,Executive,Bachelor,59217.0,10,4,Contract,No
+792,42,Male,IT,Analyst,High School,45884.0,19,2,Contract,No
+793,41,Female,Sales,Executive,High School,30454.0,4,3,Permanent,Yes
+794,26,Male,Operations,Analyst,Bachelor,99960.0,18,1,Contract,Yes
+795,26,Male,IT,Developer,Master,68618.0,18,5,Permanent,No
+796,24,Female,IT,Analyst,High School,108948.0,14,2,Permanent,No
+797,50,Female,Sales,Manager,Bachelor,87671.0,15,4,Permanent,No
+798,31,Male,Sales,Manager,High School,72111.0,8,2,Contract,Yes
+799,50,Male,Finance,Analyst,Bachelor,64613.0,3,4,Contract,No
+800,51,Male,Sales,Analyst,Master,110678.0,14,2,Contract,No
+801,44,Male,Finance,Analyst,Master,84993.0,11,4,Permanent,No
+802,29,Male,IT,Executive,Bachelor,33848.0,2,3,Contract,No
+803,23,Male,HR,Analyst,Bachelor,103672.0,13,1,Permanent,No
+804,51,Female,Operations,Developer,Bachelor,91125.0,16,3,Permanent,Yes
+805,57,Female,IT,Executive,Master,111444.0,18,1,Permanent,No
+806,56,Female,Sales,Executive,High School,86602.0,5,3,Permanent,No
+807,44,Male,Operations,Analyst,Master,97045.0,3,3,Permanent,Yes
+808,51,Female,HR,Developer,Bachelor,67222.0,6,2,Permanent,No
+809,26,Male,HR,Executive,Bachelor,74223.0,18,5,Contract,No
+810,22,Male,Finance,Manager,Master,90333.0,16,4,Permanent,No
+811,40,Female,Operations,Executive,Bachelor,77732.0,15,4,Contract,Yes
+812,48,Male,Finance,Analyst,Master,74420.0,14,4,Permanent,No
+813,31,Male,IT,Developer,Bachelor,,7,1,Contract,No
+814,24,Female,Operations,Analyst,High School,27462.0,18,4,Contract,No
+815,35,Female,IT,Manager,High School,34460.0,7,4,Contract,Yes
+816,26,Female,Finance,Manager,Bachelor,34275.0,17,2,Contract,No
+817,50,Male,Operations,Manager,Master,119213.0,15,3,Permanent,No
+818,58,Female,Finance,Analyst,High School,38269.0,19,4,Permanent,No
+819,22,Female,Operations,Executive,Master,90942.0,18,5,Permanent,No
+820,35,Male,Finance,Analyst,Bachelor,97920.0,9,4,Permanent,Yes
+821,31,Female,HR,Developer,Master,47553.0,16,1,Contract,Yes
+822,28,Female,Finance,Executive,High School,49366.0,12,1,Contract,No
+823,46,Female,HR,Manager,Master,69036.0,12,1,Contract,No
+824,25,Male,Finance,Analyst,Master,42369.0,6,4,Permanent,No
+825,26,Male,Operations,Manager,Bachelor,36795.0,9,2,Contract,Yes
+826,46,Male,Operations,Manager,,95021.0,1,5,Permanent,No
+827,24,Male,Operations,Developer,Bachelor,93154.0,3,4,Contract,No
+828,39,Female,Sales,Executive,High School,55143.0,5,2,Contract,No
+829,40,Male,IT,Developer,High School,54425.0,17,2,Contract,No
+830,53,Male,Operations,Developer,Bachelor,113209.0,5,4,Contract,Yes
+831,40,Female,HR,Developer,Bachelor,100139.0,16,4,Contract,No
+832,32,Female,Operations,Manager,High School,30368.0,13,2,Permanent,Yes
+833,21,Female,Sales,Developer,High School,29621.0,10,2,Contract,No
+834,46,Male,HR,Developer,High School,83829.0,18,2,Permanent,No
+835,34,Male,Sales,Executive,High School,85294.0,1,4,Permanent,No
+836,58,Male,HR,Executive,Bachelor,39719.0,2,2,Permanent,No
+837,57,Female,Finance,Developer,High School,54227.0,10,1,Permanent,No
+838,31,Female,IT,Executive,Bachelor,32566.0,5,4,Permanent,No
+839,56,Male,IT,Executive,Master,37306.0,13,1,Permanent,No
+840,33,Female,Sales,Developer,Master,,18,3,Permanent,No
+841,23,Female,IT,Manager,High School,49042.0,15,4,Permanent,Yes
+842,53,Female,Sales,Developer,Master,40086.0,6,3,Contract,No
+843,26,Male,Sales,Executive,Master,,7,2,Contract,No
+844,30,Female,Sales,Manager,Master,52042.0,18,2,Permanent,Yes
+845,25,Female,IT,Analyst,High School,114424.0,19,5,Permanent,Yes
+846,43,Male,Sales,Manager,High School,76618.0,15,2,Permanent,Yes
+847,30,Male,IT,Executive,Master,117050.0,6,3,Contract,No
+848,22,Female,Sales,Manager,Bachelor,43323.0,8,2,Contract,No
+849,33,Female,Operations,Developer,Master,43019.0,12,4,Permanent,Yes
+850,22,Male,Sales,Analyst,High School,,0,2,Permanent,Yes
+851,40,Male,HR,Analyst,High School,65863.0,7,5,Contract,No
+852,21,Female,Sales,Analyst,High School,35283.0,3,2,Contract,No
+853,57,Female,Finance,Executive,Master,43279.0,2,3,Permanent,No
+854,29,Female,Sales,Executive,Bachelor,71999.0,2,3,Permanent,No
+855,37,Female,HR,Analyst,High School,,12,2,Permanent,No
+856,29,Male,HR,Manager,High School,47908.0,7,3,Permanent,Yes
+857,31,Female,IT,Analyst,Master,86584.0,6,3,Contract,Yes
+858,35,Female,Operations,Manager,Bachelor,75225.0,0,5,Contract,No
+859,44,Male,Sales,Manager,Master,62952.0,15,4,Permanent,Yes
+860,58,Female,IT,Executive,High School,62663.0,5,5,Permanent,No
+861,55,Male,Operations,Manager,Bachelor,86381.0,6,1,Permanent,No
+862,50,Female,Sales,Analyst,Bachelor,72929.0,11,5,Contract,No
+863,51,Female,Finance,Executive,High School,34343.0,8,2,Permanent,No
+864,25,Male,Sales,Developer,Bachelor,101173.0,10,4,Permanent,No
+865,34,Male,HR,Developer,Bachelor,64791.0,9,2,Permanent,Yes
+866,31,Female,HR,Executive,Master,54134.0,0,1,Contract,Yes
+867,29,Female,Finance,Analyst,High School,72101.0,17,4,Permanent,No
+868,54,Female,IT,Developer,High School,94443.0,3,3,Contract,No
+869,32,Male,Operations,Developer,High School,82530.0,4,5,Permanent,Yes
+870,55,Female,Sales,Manager,High School,71799.0,8,2,Permanent,No
+871,55,Male,HR,Manager,High School,29827.0,16,1,Permanent,No
+872,21,Male,IT,Analyst,Bachelor,87653.0,2,3,Contract,No
+873,42,Female,Finance,Executive,Master,38699.0,15,5,Permanent,No
+874,49,Male,HR,Analyst,High School,116419.0,4,3,Permanent,No
+875,28,Female,Finance,Executive,Master,30313.0,15,5,Contract,Yes
+876,31,Female,Sales,Developer,Master,38598.0,2,4,Contract,No
+877,57,Female,Operations,Manager,Bachelor,53807.0,19,3,Contract,Yes
+878,34,Female,HR,Analyst,High School,95423.0,14,3,Permanent,No
+879,50,Female,HR,Analyst,Bachelor,94390.0,2,3,Contract,No
+880,55,Male,Sales,Executive,High School,70226.0,19,4,Permanent,No
+881,41,Male,IT,Executive,Bachelor,84550.0,13,1,Contract,No
+882,57,Female,Operations,Analyst,Master,,15,5,Contract,No
+883,25,Female,HR,Executive,High School,28558.0,16,3,Contract,No
+884,39,Male,Operations,Analyst,Master,100308.0,19,4,Permanent,No
+885,34,Male,HR,Analyst,Master,75113.0,17,1,Permanent,No
+886,46,Male,Operations,Analyst,Bachelor,77999.0,17,5,Permanent,No
+887,24,Male,Finance,Developer,High School,80878.0,13,4,Permanent,Yes
+888,45,Female,HR,Executive,Master,61343.0,17,5,Permanent,No
+889,45,Female,Operations,Manager,Bachelor,83219.0,14,3,Permanent,No
+890,38,Male,IT,Manager,High School,60186.0,14,1,Permanent,Yes
+891,28,Female,Finance,Executive,High School,61966.0,5,4,Permanent,Yes
+892,59,Male,Finance,Analyst,Master,58769.0,14,1,Permanent,No
+893,34,Female,IT,Manager,High School,78218.0,17,3,Contract,Yes
+894,52,Male,Operations,Manager,Master,44229.0,3,1,Contract,No
+895,58,Female,Sales,Executive,High School,100209.0,7,1,Permanent,No
+896,53,Male,IT,Manager,Bachelor,52877.0,14,2,Permanent,No
+897,43,Male,Operations,Analyst,Master,83001.0,2,1,Permanent,Yes
+898,35,Female,IT,Executive,Master,63084.0,14,5,Permanent,No
+899,53,Male,IT,Analyst,High School,106780.0,12,4,Contract,No
+900,45,Female,HR,Manager,High School,117892.0,8,2,Contract,No
+901,37,Female,Operations,Manager,,41806.0,1,4,Permanent,No
+902,53,Male,Sales,Analyst,High School,113635.0,7,4,Contract,No
+903,22,Female,HR,Developer,Bachelor,,19,3,Contract,No
+904,34,Female,IT,Manager,,65317.0,16,3,Permanent,No
+905,59,Female,IT,Developer,Bachelor,80468.0,12,2,Permanent,No
+906,26,Female,IT,Manager,Bachelor,44094.0,0,3,Permanent,No
+907,26,Female,Operations,Developer,Bachelor,82796.0,1,3,Permanent,No
+908,23,Male,Operations,Developer,Bachelor,,14,3,Contract,No
+909,27,Female,HR,Developer,Bachelor,,11,4,Permanent,Yes
+910,28,Female,Sales,Analyst,High School,26657.0,13,2,Contract,No
+911,35,Female,HR,Developer,Bachelor,64531.0,1,4,Permanent,No
+912,49,Female,Finance,Developer,,77227.0,17,5,Contract,No
+913,53,Female,IT,Developer,Bachelor,28164.0,6,4,Permanent,No
+914,50,Male,IT,Manager,Master,118078.0,5,5,Permanent,Yes
+915,59,Female,IT,Developer,Bachelor,108973.0,13,1,Contract,No
+916,47,Male,HR,Manager,Master,66247.0,7,1,Contract,Yes
+917,56,Male,HR,Developer,Bachelor,44601.0,1,5,Contract,No
+918,49,Male,IT,Developer,Bachelor,118966.0,16,5,Permanent,No
+919,58,Male,HR,Analyst,Bachelor,75599.0,4,4,Contract,No
+920,53,Female,Operations,Manager,Master,96545.0,13,5,Contract,No
+921,57,Male,Operations,Developer,Master,,19,2,Contract,No
+922,47,Male,HR,Manager,Bachelor,34417.0,2,1,Contract,No
+923,53,Female,IT,Manager,High School,83579.0,4,1,Contract,Yes
+924,24,Female,HR,Executive,Bachelor,93207.0,15,5,Contract,Yes
+925,42,Female,HR,Analyst,Master,97055.0,17,3,Contract,No
+926,22,Male,HR,Analyst,Bachelor,103270.0,16,3,Contract,No
+927,30,Female,Finance,Analyst,Master,28722.0,10,5,Contract,No
+928,25,Female,Operations,Executive,Master,95442.0,16,2,Permanent,No
+929,30,Male,Sales,Executive,Master,65031.0,15,3,Permanent,No
+930,53,Female,Sales,Analyst,Bachelor,104235.0,1,5,Contract,No
+931,58,Female,Finance,Executive,Master,46438.0,3,2,Permanent,No
+932,33,Female,HR,Executive,Master,83819.0,6,2,Permanent,Yes
+933,51,Female,Finance,Executive,,68856.0,1,4,Contract,Yes
+934,56,Male,Finance,Analyst,Master,58576.0,5,2,Contract,No
+935,44,Female,IT,Analyst,Bachelor,66938.0,16,3,Contract,Yes
+936,35,Female,Operations,Analyst,Master,74028.0,6,3,Contract,Yes
+937,49,Male,Sales,Executive,High School,84807.0,4,5,Contract,Yes
+938,28,Female,HR,Analyst,High School,74877.0,4,5,Contract,No
+939,25,Male,Sales,Executive,Master,68461.0,19,2,Permanent,No
+940,49,Female,Sales,Developer,High School,118474.0,15,1,Contract,No
+941,24,Male,Operations,Executive,Bachelor,65469.0,18,4,Permanent,No
+942,32,Male,Sales,Manager,High School,108136.0,8,1,Contract,No
+943,22,Male,Sales,Analyst,Master,45435.0,4,2,Contract,No
+944,47,Male,Finance,Analyst,Master,109117.0,7,2,Permanent,Yes
+945,51,Female,Operations,Manager,Bachelor,39191.0,8,1,Contract,Yes
+946,56,Male,IT,Executive,Master,109726.0,4,4,Contract,No
+947,56,Female,HR,Developer,Bachelor,52386.0,9,1,Permanent,No
+948,46,Male,Sales,Manager,High School,56721.0,1,5,Contract,No
+949,47,Male,HR,Manager,High School,79786.0,8,3,Permanent,No
+950,25,Male,IT,Executive,Bachelor,38704.0,10,5,Contract,No
+951,40,Female,HR,Analyst,Bachelor,81635.0,3,3,Contract,Yes
+952,31,Male,IT,Executive,Master,,1,2,Permanent,Yes
+953,30,Female,Finance,Manager,High School,115710.0,5,4,Contract,Yes
+954,58,Female,Sales,Manager,Bachelor,87993.0,13,1,Permanent,No
+955,26,Female,IT,Analyst,High School,105122.0,0,4,Permanent,No
+956,28,Female,HR,Analyst,Bachelor,,17,1,Permanent,No
+957,43,Female,Sales,Analyst,High School,26814.0,6,5,Contract,Yes
+958,46,Female,Finance,Executive,Master,103537.0,0,5,Contract,No
+959,32,Female,Sales,Analyst,High School,75258.0,0,1,Permanent,No
+960,46,Female,IT,Manager,High School,41508.0,0,4,Contract,Yes
+961,33,Female,Finance,Manager,High School,110166.0,3,1,Contract,Yes
+962,38,Male,HR,Developer,High School,,3,2,Contract,No
+963,45,Male,Finance,Executive,High School,60699.0,17,5,Permanent,No
+964,53,Male,Finance,Developer,Master,71335.0,10,2,Contract,No
+965,32,Male,Operations,Manager,Bachelor,71806.0,0,5,Permanent,No
+966,56,Male,Finance,Developer,High School,102853.0,9,5,Contract,No
+967,24,Female,Finance,Manager,Master,88768.0,8,3,Contract,No
+968,25,Female,Sales,Developer,High School,60739.0,3,2,Permanent,No
+969,57,Female,HR,Analyst,High School,59785.0,5,2,Contract,No
+970,28,Female,Sales,Developer,Bachelor,56980.0,15,3,Permanent,Yes
+971,48,Female,Sales,Analyst,High School,114335.0,1,4,Contract,No
+972,51,Female,IT,Analyst,Master,119702.0,17,2,Permanent,No
+973,29,Female,Sales,Executive,Master,110016.0,9,1,Contract,Yes
+974,49,Male,Operations,Analyst,Bachelor,26609.0,16,3,Contract,No
+975,34,Male,Operations,Analyst,High School,91253.0,12,2,Contract,No
+976,42,Male,IT,Developer,Master,110481.0,17,4,Permanent,No
+977,31,Male,HR,Manager,High School,116128.0,12,2,Permanent,No
+978,43,Female,HR,Executive,High School,53141.0,16,5,Permanent,No
+979,21,Female,Sales,Analyst,High School,55009.0,4,1,Contract,No
+980,57,Female,Sales,Executive,Bachelor,31782.0,10,3,Permanent,No
+981,41,Male,Sales,Developer,High School,117072.0,6,5,Permanent,No
+982,46,Female,HR,Analyst,Master,50933.0,9,4,Permanent,No
+983,56,Female,Finance,Developer,High School,102154.0,16,5,Permanent,No
+984,43,Female,Operations,Executive,Master,33307.0,14,5,Permanent,No
+985,21,Male,Finance,Developer,High School,117207.0,17,4,Permanent,No
+986,35,Female,Finance,Executive,Master,100874.0,18,5,Permanent,No
+987,41,Male,HR,Developer,Master,63346.0,1,3,Permanent,Yes
+988,29,Male,Finance,Executive,High School,75772.0,3,2,Permanent,No
+989,29,Male,IT,Manager,High School,97084.0,2,5,Permanent,No
+990,30,Male,Sales,Developer,Master,65149.0,6,3,Contract,No
+991,46,Female,IT,Developer,Bachelor,111700.0,17,2,Contract,Yes
+992,55,Male,Operations,Manager,High School,52526.0,9,2,Permanent,Yes
+993,45,Male,Sales,Manager,Bachelor,110712.0,6,5,Contract,No
+994,46,Female,Finance,Developer,High School,93477.0,7,3,Contract,No
+995,31,Female,Operations,Manager,High School,30695.0,5,5,Permanent,No
+996,58,Male,Sales,Analyst,High School,64169.0,0,4,Permanent,No
+997,22,Female,Finance,Executive,High School,72947.0,3,2,Permanent,No
+998,27,Male,IT,Executive,Bachelor,72224.0,13,5,Contract,No
+999,38,Male,Sales,Executive,High School,70865.0,16,2,Permanent,Yes
+1000,47,Male,Finance,Analyst,Master,50553.0,19,3,Contract,No
